@@ -12,7 +12,6 @@ I approach engineering and data problems through reproducible experiments, expli
 |---|---|---|
 | [Reloop](https://github.com/reavilesce11/reloop) | Local orchestration of two AI coding assistants, independent review, context management, privacy checks and human approval | 138 automated tests documented; measured context reduction from 49,240 to 11,178 characters in the reported experiment |
 | [Metadata Quality Pipeline](https://github.com/reavilesce11/metadata-quality-pipeline) | Python, SQL and SQLite ingestion, deterministic matching, validation and auditability | 18 automated tests documented; synthetic dataset and review queue with explicit reasons |
-
 | [Catalog Matching ML](https://github.com/reavilesce11/catalog-matching-ml) | Supervised learning, explainable specifications, evaluation and human review | 1,224 synthetic queries; 5 local tests; 91.1% precision among accepted matches at 33.2% coverage; ML tied the normalized rule |
 
 ## Research interests
